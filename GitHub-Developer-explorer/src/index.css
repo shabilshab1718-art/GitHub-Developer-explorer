@@ -1,0 +1,29 @@
+
+@import "tailwindcss";
+
+/* Global project background */
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+
+  background-image:
+    linear-gradient(
+      rgba(7, 20, 46, 0.72),
+      rgba(7, 20, 46, 0.72)
+    ),
+    url("./assets/gitimage.jpg");
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* React root */
+#root {
+  min-height: 100vh;
+}
